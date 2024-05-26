@@ -1,3 +1,4 @@
+
 # Класс ResourcePlaceAttribute
 Атрибут класса, производного от [LocalizationBase](LocalizationBase-ru), связывающий его с ресурсом текущей или другой сборки, в котором содержатся зависящие от культуры значения. Применяется к классу, однократно.
 ### Конструктор
@@ -21,3 +22,4 @@ internal class MessageService: LocalizationBase
 }
 
 ````
+![Снимок экрана 2024-02-09 212522](https://github.com/Leksiqq/Localization/assets/103742789/f4d12ad0-c2ff-43c8-aa85-8f3c58eac2c6)
