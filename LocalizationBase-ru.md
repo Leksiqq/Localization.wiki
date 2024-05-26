@@ -11,6 +11,7 @@
 Методы `GetString()` и `GetObject()` предназначены для определения свойств потомка класса `LocalizationBase`, который как раз используется для локализации.
 
 ### Пример
+````
 using Net.Leksi.Localization;
 
 namespace ConsoleApp1;
