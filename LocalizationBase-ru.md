@@ -5,7 +5,8 @@
 * `public string this[string ask] { get; }` - индексатор, возвращающий строковое значение по ключу `ask`. Не рекомендуется использовать!
 ### Методы
 * `public IEnumerable<ResourceInfo> GetResourceInfo()` - возвращает последовательность объектов [ResourceInfo](ResourceInfo-ru) с информацией обо всех свойствах, определённых в данном потомке класса `LocalizationBase` в контексте установленной культуры. Рекомендуется использовать в процессе разработки для трассировки.
-* `protected string GetString([CallerMemberName] string ask = null!)` - возвращает по ключу `ask` строковое значение в контексте установленной культуры. В случае отсутствия такого ресурса возвращает значение ключа `ask` в квадратных скобках
+* `public IEnumerable<CultureInfo> GetSupportedCultures()` -  возвращает последовательность объектов `CultureInfo`, для которых задано хотя бы одно значение свойства.
+* `protected string GetString([CallerMemberName] string ask = null!)` - возвращает по ключу `ask` строковое значение в контексте установленной культуры. В случае отсутствия такого ресурса возвращает значение ключа `ask` в квадратных скобках.
 * `protected object? GetObject([CallerMemberName] string ask = null!)` - возвращает по ключу `ask` строковое значение в контексте установленной культуры.
 
 Методы `GetString()` и `GetObject()` предназначены для определения свойств потомка класса `LocalizationBase`, который как раз используется для локализации.
@@ -57,3 +58,5 @@ logger.LogInformation("{Msg}", messageService.GreetingMessage);
 
 logger.LogInformation("{Msg}", string.Format(messageService.FormattedMessage, DateTime.Today.AddDays(-3), 37.63));
 ````
+
+**Раньше:** ([StyleCombiner](StyleCombiner-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([XamlServiceProviderCatcher](XamlServiceProviderCatcher-ru))
