@@ -59,4 +59,4 @@ logger.LogInformation("{Msg}", messageService.GreetingMessage);
 logger.LogInformation("{Msg}", string.Format(messageService.FormattedMessage, DateTime.Today.AddDays(-3), 37.63));
 ````
 
-**Раньше:** ([StyleCombiner](StyleCombiner-ru)) **Начало:**([Обзор](Обзор)) **Дальше:**([XamlServiceProviderCatcher](XamlServiceProviderCatcher-ru))
+**Начало:**([Обзор](Обзор)) **Дальше:**([XamlServiceProviderCatcher](XamlServiceProviderCatcher-ru))
