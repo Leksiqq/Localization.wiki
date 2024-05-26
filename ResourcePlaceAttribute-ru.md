@@ -22,4 +22,4 @@ internal class MessageService: LocalizationBase
 }
 
 ````
-![Снимок экрана 2024-05-26 171241](https://github.com/Leksiqq/Localization/assets/103742789/07c2f1cc-cadf-4baf-8e1e-a93b04a9024d)
+![Снимок экрана 2024-05-26 173839](https://github.com/Leksiqq/Localization/assets/103742789/665f7b2c-0fd8-4e79-8dc3-782a181055f8)
