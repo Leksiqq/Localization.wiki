@@ -4,4 +4,4 @@
 
 Welcome to the **Net.Leksi.Localization** library page!
 
-[Overview] (Overview) ● [LocalizationBase](LocalizationBase-en) ● [ResourcePlaceAttribute](ResourcePlaceAttribute-en) ● [ResourceInfo](ResourceInfo-en) ● [Demo and usage principles](Demo-and-usage-principles)
+[Overview](Overview) ● [LocalizationBase](LocalizationBase-en) ● [ResourcePlaceAttribute](ResourcePlaceAttribute-en) ● [ResourceInfo](ResourceInfo-en) ● [Demo and usage principles](Demo-and-usage-principles)
