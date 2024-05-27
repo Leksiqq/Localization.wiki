@@ -6,7 +6,7 @@ All classes are contained in the *Net.Leksi.Localization* namespace.
 * [ResourcePlaceAttribute](ResourcePlaceAttribute-en) is an attribute of a class derived from [LocalizationBase](LocalizationBase-en) that associates it with an application or other assembly resource that contains culture-specific values.
 * [ResourceInfo](ResourceInfo-en) - auxiliary class for use in the development process. Contains information about a culture-specific value: key, value, value type, what class it is a property of, the name of the resource it came from, the *locale* of that resource.
 
-The principles of using the library are described in the section [Demo and principles of use] using the example of a test application from the article [Localization in .NET](https://learn.microsoft.com/en-us/dotnet/ core/extensions/localization) and demo applications based on WPF.
+The principles of using the library are described in the section [Demo and principles of use] using the example of a test application from the article [Localization in .NET](https://learn.microsoft.com/en-us/dotnet/core/extensions/localization) and demo applications based on WPF.
 
 Sources are [here](../tree/master)
 
