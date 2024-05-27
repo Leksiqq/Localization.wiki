@@ -2,7 +2,7 @@
 
 Source: [ConsoleApp1](../tree/master/Demo/ConsoleApp1).
 
-Let's build a console application with the functionality described in the article [Localization in .NET](https://learn.microsoft.com/en-en/dotnet/core/extensions/localization), using the **Net.Leksi.Localization* library *.
+Let's build a console application with the functionality described in the article [Localization in .NET](https://learn.microsoft.com/en-en/dotnet/core/extensions/localization), using the **Net.Leksi.Localization** library.
 
 ![2024-05-27_13-07-01](https://github.com/Leksiqq/Localization/assets/103742789/9609e1fc-1603-48b2-8a0e-d674968ce426)
 
