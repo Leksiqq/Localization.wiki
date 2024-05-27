@@ -18,7 +18,7 @@ namespace ConsoleApp1;
 internal class MessageService: LocalizationBase
 {
     public string GreetingMessage => GetString();
-    public string FormattedMessage => GetString();
+    public string DinnerPriceFormat(params object?[] args) => GetFormattedString(args);
 }
 
 ````
