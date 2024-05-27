@@ -6,7 +6,7 @@
 * `public IEnumerable<ResourceInfo> GetResourceInfo()` - возвращает последовательность объектов [ResourceInfo](ResourceInfo-ru) с информацией обо всех свойствах и методах, определённых в данном потомке класса `LocalizationBase` в контексте установленной культуры. Рекомендуется использовать в процессе разработки для трассировки.
 * `public IEnumerable<CultureInfo> GetSupportedCultures()` -  возвращает последовательность объектов `CultureInfo`, для которых задан набор ресурсов.
 * `protected string GetString([CallerMemberName] string ask = null!)` - возвращает по ключу `ask` строковое значение в контексте установленной культуры. В случае отсутствия такого ресурса возвращает значение ключа `ask` в квадратных скобках.
-* `protected object? GetObject([CallerMemberName] string ask = null!)` - возвращает по ключу `ask` строковое значение в контексте установленной культуры.
+* `protected object? GetObject([CallerMemberName] string ask = null!)` - возвращает по ключу `ask` объект в контексте установленной культуры. В случае отсутствия такого ресурса возвращает `null`.
 * `protected string GetFormattedString(object?[] args, [CallerMemberName] string ask = null!)` - возвращает строку, построенную с помощью формата, полученного по ключу `ask` и переданного массива `args`. Форматирование производится в контексте заданной культуры.
 
 Методы `GetString()` и `GetObject()` предназначены для определения свойств потомка класса `LocalizationBase`, который как раз используется для локализации. Метод `GetFormattedString(...)` предназначен для методов, возвращающих форматированные строки.
