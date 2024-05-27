@@ -5,7 +5,7 @@
 * `public string this[string ask] { get; }` - индексатор, возвращающий строковое значение по ключу `ask`. Не рекомендуется использовать!
 ### Методы
 * `public IEnumerable<ResourceInfo> GetResourceInfo()` - возвращает последовательность объектов [ResourceInfo](ResourceInfo-ru) с информацией обо всех свойствах, определённых в данном потомке класса `LocalizationBase` в контексте установленной культуры. Рекомендуется использовать в процессе разработки для трассировки.
-* `public IEnumerable<CultureInfo> GetSupportedCultures()` -  возвращает последовательность объектов `CultureInfo`, для которых задано хотя бы одно значение свойства.
+* `public IEnumerable<CultureInfo> GetSupportedCultures()` -  возвращает последовательность объектов `CultureInfo`, для которых задан набор ресурсов.
 * `protected string GetString([CallerMemberName] string ask = null!)` - возвращает по ключу `ask` строковое значение в контексте установленной культуры. В случае отсутствия такого ресурса возвращает значение ключа `ask` в квадратных скобках.
 * `protected object? GetObject([CallerMemberName] string ask = null!)` - возвращает по ключу `ask` строковое значение в контексте установленной культуры.
 
