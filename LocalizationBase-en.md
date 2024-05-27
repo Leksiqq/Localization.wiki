@@ -5,9 +5,9 @@ The base class for objects whose properties contain and methods return values th
 ### Methods
 * `public IEnumerable<ResourceInfo> GetResourceInfo()` - returns a sequence of [ResourceInfo](ResourceInfo-en) objects with information about all properties and methods defined in this descendant of the `LocalizationBase` class in the context of the installed culture. Recommended for use during development for tracing.
 * `public IEnumerable<CultureInfo> GetSupportedCultures()` - returns a sequence of `CultureInfo` objects for which a set of resources is specified.
-* `protected string GetString([CallerMemberName] string ask = null!)` - returns a string value for the `ask` key in the context of the installed culture. If there is no such resource, returns the value of the `ask` key in square brackets.
-* `protected object? GetObject([CallerMemberName] string ask = null!)` - returns an object for the `ask` key in the context of the established culture. In the absence of such a resource, it returns 'null'.
-* `protected string GetFormattedString(object?[] args, [CallerMemberName] string ask = null!)` - returns a string constructed using the format obtained from the `ask` key and the passed `args` array. Formatting is done in the context of a given culture.
+* `protected string GetString([CallerMemberName] string ask = null!)` - returns a string value for the `ask` key in the context of the `Culture`. If there is no such resource, returns the value of the `ask` key in square brackets.
+* `protected object? GetObject([CallerMemberName] string ask = null!)` - returns an object for the `ask` key in the context of the `Culture`. In the absence of such a resource, it returns 'null'.
+* `protected string GetFormattedString(object?[] args, [CallerMemberName] string ask = null!)` - returns a string constructed using the format obtained from the `ask` key and the passed `args` array. Formatting is done in the context of the `Culture`.
 
 The `GetString()` and `GetObject()` methods are intended to determine the properties of the descendant of the `LocalizationBase` class, which is used for localization. The `GetFormattedString(...)` method is for methods that return formatted strings.
 
