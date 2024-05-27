@@ -39,11 +39,6 @@ using static System.Text.Encoding;
 
 Console.OutputEncoding = Unicode;
 
-if (args is [var cultureName])
-{
-    CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo(cultureName);
-}
-
 HostApplicationBuilder builder = Host.CreateApplicationBuilder(args);
 builder.Services.AddSingleton<MessageService> ();
 builder.Logging.SetMinimumLevel(LogLevel.Information);
@@ -54,10 +49,17 @@ ILogger logger = host.Services.GetRequiredService<ILoggerFactory>()
         .CreateLogger("Localization.Example");
 
 MessageService messageService = host.Services.GetRequiredService<MessageService>();
+if (args is [var cultureName])
+{
+    messageService.Culture = CultureInfo.GetCultureInfo(cultureName);
+}
+
 
 logger.LogInformation("{Msg}", messageService.GreetingMessage);
 
-logger.LogInformation("{Msg}", string.Format(messageService.FormattedMessage, DateTime.Today.AddDays(-3), 37.63));
+logger.LogInformation("{Msg}", 
+    messageService.DinnerPriceFormat(DateTime.Today.AddDays(-3), 37.63)
+);
 ````
 
 **Начало:**([Обзор](Обзор)) **Дальше:**([ResourcePlaceAttribute](ResourcePlaceAttribute-ru))
