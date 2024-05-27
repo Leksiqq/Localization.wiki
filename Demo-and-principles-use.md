@@ -2,7 +2,7 @@
 
 Source: [ConsoleApp1](../tree/master/Demo/ConsoleApp1).
 
-Let's build a console application with the functionality described in the article [Localization in .NET](https://learn.microsoft.com/en-en/dotnet/core/extensions/localization), using the **Net.Leksi.Localization** library.
+Let's build a console application with the functionality described in the article [Localization in .NET](https://learn.microsoft.com/en-en/dotnet/core/extensions/localization), using the **Net.Leksi.Localizationlibrary**.
 
 ![2024-05-27_13-07-01](https://github.com/Leksiqq/Localization/assets/103742789/9609e1fc-1603-48b2-8a0e-d674968ce426)
 
@@ -90,7 +90,7 @@ Source: [WpfApp1](../tree/master/Demo/WpfApp1).
 
 ![2024-05-27_16-37-46](https://github.com/Leksiqq/Localization/assets/103742789/4e82d966-a699-4904-9765-4e54ad804b10)
 
-![2024-05-27_15-50-30](https://github.com/Leksiqq/Localization/assets/103742789/4271af87-4524-400b-9cc5-15f01bacc614)
+![2024-05-27_17-29-12](https://github.com/Leksiqq/Localization/assets/103742789/1a88ff8a-b753-4962-b8bb-1a05e0f525b6)
 
 * Add a class `MyMessageService` inheriting from `ConsoleApp1.MessageService` and associate it with resources:
 
@@ -114,24 +114,17 @@ Here we configure dependency injection, adding an instance of the `MyMessageServ
 
 ![2024-05-27_16-22-11](https://github.com/Leksiqq/Localization/assets/103742789/b108cf06-de34-4b49-8201-58e4b69a7fe4)
 
-
-* Let's add the `MessageServiceMarkup` class - a Xaml markup extension that allows you to get a localizer directly in the markup.
-
-[MessageServiceMarkup.cs](../tree/master/Demo/WpfApp1/MessageServiceMarkup.cs)
-
-![2024-05-27_16-08-51](https://github.com/Leksiqq/Localization/assets/103742789/858694ab-bcfa-46c5-8320-25a372e32b1e)
-
 * Mark up `MainWindow.xaml`:
 
 [MainWindow.xaml](../tree/master/Demo/WpfApp1/MainWindow.xaml)
 
-![2024-05-27_16-14-02](https://github.com/Leksiqq/Localization/assets/103742789/c1f597e3-0961-4b4b-a6b0-66e59389439f)
+![2024-05-27_17-26-49](https://github.com/Leksiqq/Localization/assets/103742789/5b959b20-4d00-42a2-8f15-7d8a303eaba1)
 
 Here we use the `MainWindowTitle` and `GreetingMessage` properties directly in the markup:
 
-`Title="{Binding MainWindowTitle, Source={local:MessageServiceMarkup}}"`
+`Title="{Binding MainWindowTitle, Source={StaticResource MessageService}}"`
 
-`Text="{Binding GreetingMessage, Source={local:MessageServiceMarkup}}"`
+`Text="{Binding GreetingMessage, Source={StaticResource MessageService}}"`
 
 * Add the necessary code to `MainWindow.xaml.cs`:
 
@@ -161,4 +154,4 @@ We fill the source of `ListBox` elements with a certain number of cultures, writ
 ![2024-05-27_16-44-37](https://github.com/Leksiqq/Localization/assets/103742789/6a448eb3-be28-4301-b4b9-79d058ce6d0b)
 ![2024-05-27_16-44-49](https://github.com/Leksiqq/Localization/assets/103742789/a2f14562-8b12-4614-8c77-7df688fbc361)
 
-**Previously:** ([ResourceInfo](ResourceInfo-en)) **Start:**([Overview](Overview))
+**Previously:** ([ResourceInfo](ResourceInfo-en)) **Start:**([Overeview](Overeview))
