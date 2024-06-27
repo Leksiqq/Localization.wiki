@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 ### Console application
 
 Source: [ConsoleApp1](../tree/master/Demo/ConsoleApp1).
