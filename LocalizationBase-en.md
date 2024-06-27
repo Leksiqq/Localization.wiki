@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # LocalizationBase class 
 The base class for objects whose properties contain and methods return values that depend on a given culture. Implements the `System.ComponentModel.INotifyPropertyChanged` interface, allowing use in WPF projects with run-time culture changes.
 ### Properties
