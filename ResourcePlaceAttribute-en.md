@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 # Class ResourcePlaceAttribute
 An attribute of a class derived from [LocalizationBase](LocalizationBase-en) that associates it with a resource in the current or another assembly that contains culture-specific values. Applies to a class, once.
 ### Constructor
