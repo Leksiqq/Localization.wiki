@@ -1,3 +1,5 @@
+**Attention!** _This article, as well as this announcement, are automatically translated from Russian_.
+
 The **Net.Leksi.Localization** library is designed to simplify the process of localizing and internationalizing applications. It is a wrapper for the standard application resource system, allowing you to separate localization actions in the code from actions with resources, increasing the clarity and readability of the code.
 
 All classes are contained in the *Net.Leksi.Localization* namespace.
